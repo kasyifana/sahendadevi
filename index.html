@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahenda Devi | Development Economics & Student Leader Portfolio</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Academic and organizational portfolio of Sahenda Devi - Development Economics student at Universitas Negeri Semarang with competencies in leadership, communication, research, and field project management.">
+  <meta name="keywords" content="Sahenda Devi, Development Economics, Universitas Negeri Semarang, Student Portfolio, PMR, Aksavera, SI SEMAR, Tlogowungu, Pati, Central Java">
+  <meta name="author" content="Sahenda Devi">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sahenda Devi | Development Economics & Student Leader Portfolio">
+  <meta property="og:description" content="Academic and organizational portfolio of Sahenda Devi - Development Economics student at Universitas Negeri Semarang.">
+  <meta property="og:image" content="assets/sahenda_devi.png">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Sahenda Devi | Development Economics & Student Leader Portfolio">
+  <meta property="twitter:description" content="Academic and organizational portfolio of Sahenda Devi - Development Economics student at Universitas Negeri Semarang.">
+  <meta property="twitter:image" content="assets/sahenda_devi.png">
+
+  <!-- Google Fonts: Playfair Display (Serif) & Inter (Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-[#FAFAFA] text-navy-800 font-sans selection:bg-teal-100 selection:text-teal-900 antialiased overflow-x-hidden">
+
+  <!-- Floating Sticky Navigation Bar -->
+  <header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-white/70 backdrop-blur-md border-b border-slate-100/50 py-4">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 flex justify-between items-center">
+      <!-- Logo Branding -->
+      <a href="#hero" class="flex items-center space-x-2 group">
+        <span class="font-serif font-bold text-xl tracking-tight text-navy-900 group-hover:text-teal-600 transition-colors duration-300">Sahenda Devi<span class="text-teal-600">.</span></span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wide">
+        <a href="#hero" class="text-navy-900 hover:text-teal-600 transition-colors duration-300 relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-teal-500 after:transition-all after:duration-300 hover:after:w-full">Home</a>
+        <a href="#tentang" class="text-navy-600 hover:text-teal-600 transition-colors duration-300 relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-teal-500 after:transition-all after:duration-300 hover:after:w-full">About</a>
+        <a href="#perjalanan" class="text-navy-600 hover:text-teal-600 transition-colors duration-300 relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-teal-500 after:transition-all after:duration-300 hover:after:w-full">Timeline</a>
+        <a href="#keahlian" class="text-navy-600 hover:text-teal-600 transition-colors duration-300 relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-teal-500 after:transition-all after:duration-300 hover:after:w-full">Skills</a>
+        <a href="#kontak" class="bg-navy-900 text-white px-5 py-2 rounded-full hover:bg-teal-600 transition-all duration-300 hover:shadow-lg hover:shadow-teal-500/20 text-xs font-semibold uppercase tracking-wider">Contact Me</a>
+      </nav>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button id="menu-btn" class="md:hidden text-navy-900 hover:text-teal-600 focus:outline-none transition-colors" aria-label="Toggle Menu">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-white border-b border-slate-100 shadow-xl py-6 px-6 transition-all duration-300 ease-in-out">
+      <div class="flex flex-col space-y-4 text-sm font-semibold tracking-wide">
+        <a href="#hero" class="text-navy-900 hover:text-teal-600 py-2 border-b border-slate-50">Home</a>
+        <a href="#tentang" class="text-navy-600 hover:text-teal-600 py-2 border-b border-slate-50">About</a>
+        <a href="#perjalanan" class="text-navy-600 hover:text-teal-600 py-2 border-b border-slate-50">Timeline</a>
+        <a href="#keahlian" class="text-navy-600 hover:text-teal-600 py-2 border-b border-slate-50">Skills</a>
+        <a href="#kontak" class="bg-navy-900 text-white text-center py-3 rounded-xl hover:bg-teal-600 transition-all">Contact Me</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="min-h-screen flex items-center pt-24 pb-16 md:py-0 relative overflow-hidden bg-gradient-to-b from-white to-slate-50/50">
+    <!-- Subtle Background Decors -->
+    <div class="absolute top-1/4 left-0 w-96 h-96 bg-teal-500/5 rounded-full filter blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-10 right-0 w-[500px] h-[500px] bg-navy-900/[0.02] rounded-full filter blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-6 md:px-12 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+      
+      <!-- Hero Left: Content -->
+      <div class="lg:col-span-7 flex flex-col justify-center space-y-6 order-2 lg:order-1 text-center lg:text-left z-10">
+        <div class="hero-animate inline-flex items-center space-x-2 bg-teal-50 border border-teal-100 text-teal-700 px-3 py-1.5 rounded-full text-xs font-semibold tracking-wide self-center lg:self-start" style="animation-delay: 100ms;">
+          <span class="w-2 h-2 rounded-full bg-teal-500 pulse-teal"></span>
+          <span>Development Economics & Leadership</span>
+        </div>
+        
+        <h1 class="hero-animate text-4xl sm:text-5xl md:text-6xl font-serif font-bold text-navy-900 leading-[1.1]" style="animation-delay: 200ms;">
+          Sahenda Devi
+        </h1>
+        
+        <p class="hero-animate text-lg md:text-xl font-medium text-navy-600 italic font-serif leading-relaxed" style="animation-delay: 350ms;">
+          "The Catalyst for Sustainable Development & Community Leadership"
+        </p>
+
+        <p class="hero-animate text-navy-500 text-base md:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0" style="animation-delay: 500ms;">
+          An undergraduate student in Development Economics at Universitas Negeri Semarang who is highly dedicated with a strong leadership track record. Proven ability in leading teams, analytical research, and field project management to drive tangible social impact.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="hero-animate flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4" style="animation-delay: 650ms;">
+          <a href="#kontak" class="w-full sm:w-auto bg-navy-900 text-white text-center px-8 py-4 rounded-full font-semibold hover:bg-teal-600 transition-all duration-300 hover:shadow-xl hover:shadow-teal-500/20 tracking-wide text-sm flex items-center justify-center space-x-2">
+            <i data-lucide="mail" class="w-4 h-4"></i>
+            <span>Contact Me</span>
+          </a>
+          <a href="#perjalanan" class="w-full sm:w-auto bg-white border border-slate-200 text-navy-800 text-center px-8 py-4 rounded-full font-semibold hover:border-teal-500 hover:text-teal-600 transition-all duration-300 tracking-wide text-sm flex items-center justify-center space-x-2">
+            <span>View Experience</span>
+            <i data-lucide="arrow-down" class="w-4 h-4 animate-bounce"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Right: Premium Red Background Formal Passport Photo -->
+      <div class="lg:col-span-5 flex justify-center order-1 lg:order-2 z-10" style="animation-delay: 300ms;">
+        <div class="hero-animate relative w-[280px] sm:w-[320px] lg:w-[360px] aspect-[3/4]" style="animation-delay: 300ms;">
+          
+          <!-- Abstract Background Borders & Frames -->
+          <div class="absolute -inset-3 bg-gradient-to-tr from-teal-500 to-navy-900 rounded-3xl opacity-20 filter blur-lg animate-pulse"></div>
+          
+          <!-- Outer Solid Offset Border -->
+          <div class="absolute inset-0 border-2 border-teal-500/50 rounded-2xl translate-x-3 translate-y-3 transition-transform duration-500 hover:translate-x-1 hover:translate-y-1"></div>
+          
+          <!-- Main Photo Container -->
+          <div class="absolute inset-0 bg-white p-3 rounded-2xl shadow-2xl transition-all duration-500 hover:scale-[1.02] hover:-rotate-1 group">
+            <div class="relative w-full h-full overflow-hidden rounded-xl bg-slate-100">
+              <!-- Red Background Passport Photo -->
+              <img src="assets/sahenda_devi.png" alt="Sahenda Devi Formal Passport Photo" class="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105">
+              
+              <!-- Dark overlay vignette on image border -->
+              <div class="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent opacity-60"></div>
+            </div>
+          </div>
+
+          <!-- Decorative Floating Academic Tag -->
+          <div class="absolute -bottom-4 -left-4 bg-white border border-slate-100 shadow-xl rounded-xl px-4 py-3 flex items-center space-x-2.5 transition-all duration-300 hover:scale-105">
+            <div class="p-1.5 rounded-lg bg-teal-50 text-teal-600">
+              <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest leading-none">Student</p>
+              <p class="text-xs font-bold text-navy-900 leading-tight">UNNES 2025</p>
+            </div>
+          </div>
+
+          <!-- Decorative Floating Org Tag -->
+          <div class="absolute -top-4 -right-4 bg-white border border-slate-100 shadow-xl rounded-xl px-4 py-3 flex items-center space-x-2.5 transition-all duration-300 hover:scale-105">
+            <div class="p-1.5 rounded-lg bg-navy-50 text-navy-800">
+              <i data-lucide="award" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest leading-none">Leadership</p>
+              <p class="text-xs font-bold text-navy-900 leading-tight">8+ Roles</p>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Scroll Down Mouse Indicator -->
+    <div class="absolute bottom-6 left-1/2 transform -translate-x-1/2 hidden md:block">
+      <a href="#tentang" class="flex flex-col items-center space-y-2 text-slate-400 hover:text-teal-600 transition-colors duration-300">
+        <span class="text-[10px] font-semibold uppercase tracking-widest">Scroll Down</span>
+        <div class="w-6 h-10 border-2 border-slate-300 rounded-full flex justify-center p-1.5">
+          <div class="w-1.5 h-1.5 bg-teal-500 rounded-full animate-bounce"></div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- About Me & Quick Stats Section -->
+  <section id="tentang" class="py-20 md:py-28 bg-white border-y border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+      
+      <!-- Section Title -->
+      <div class="text-center max-w-3xl mx-auto mb-16 md:mb-20 reveal">
+        <h2 class="font-serif font-bold text-3xl md:text-4xl text-navy-900">Profile & Leadership Vision</h2>
+        <div class="w-16 h-1 bg-teal-500 mx-auto mt-4 rounded-full"></div>
+        <p class="text-slate-500 mt-4 text-base md:text-lg">Grounded in Development Economics and forged through hands-on community leadership, I am committed to acting as a catalyst for social and academic progress.</p>
+      </div>
+
+      <!-- Content Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Left: Summary Text -->
+        <div class="lg:col-span-7 space-y-6 reveal">
+          <h3 class="font-serif font-bold text-2xl text-navy-900 leading-snug">
+            Dedication to Economic Analysis for Real Social Impact
+          </h3>
+          <p class="text-navy-600 leading-relaxed text-base md:text-lg">
+            As a student in the <strong>Development Economics program at Universitas Negeri Semarang (UNNES)</strong>, I believe that macroeconomic analysis and sustainable development should not only be tested on academic papers but also actively applied in the field through robust organizational structures.
+          </p>
+          <div class="bg-slate-50 border-l-4 border-teal-500 p-5 rounded-r-xl shadow-sm">
+            <p class="text-navy-800 italic leading-relaxed text-sm md:text-base">
+              "An active student with extensive leadership and organizational experience. Possesses strong teamwork, communication, and analytical research skills. Actively involved in social, environmental, and academic projects that foster responsibility."
+            </p>
+          </div>
+          <p class="text-navy-600 leading-relaxed text-sm md:text-base">
+            Equipped with large-scale project coordination experience, I possess strong analytical sensitivity, crisis management capabilities, and strategic communication skills. I am ready to collaborate with institutions, corporations, or community service initiatives to deliver inclusive development solutions.
+          </p>
+        </div>
+
+        <!-- Right: Stats and Quick Info Card -->
+        <div class="lg:col-span-5 space-y-8 reveal">
+          
+          <!-- Stats Grid -->
+          <div class="grid grid-cols-3 gap-4">
+            <div class="bg-slate-50 p-5 rounded-2xl border border-slate-100 text-center hover:shadow-md transition-shadow">
+              <span class="block font-serif text-3xl font-bold text-teal-600">4+</span>
+              <span class="text-[11px] font-bold text-navy-500 uppercase tracking-wider block mt-1">Institutions</span>
+            </div>
+            <div class="bg-slate-50 p-5 rounded-2xl border border-slate-100 text-center hover:shadow-md transition-shadow">
+              <span class="block font-serif text-3xl font-bold text-navy-900">8+</span>
+              <span class="text-[11px] font-bold text-navy-500 uppercase tracking-wider block mt-1">Organizations</span>
+            </div>
+            <div class="bg-slate-50 p-5 rounded-2xl border border-slate-100 text-center hover:shadow-md transition-shadow">
+              <span class="block font-serif text-3xl font-bold text-teal-600">12+</span>
+              <span class="text-[11px] font-bold text-navy-500 uppercase tracking-wider block mt-1">Skills</span>
+            </div>
+          </div>
+
+          <!-- Quick Interactive Contacts Card -->
+          <div class="bg-navy-900 text-white rounded-3xl p-6 sm:p-8 shadow-xl shadow-navy-950/20 relative overflow-hidden">
+            <div class="absolute -right-12 -bottom-12 w-40 h-40 bg-teal-500/10 rounded-full filter blur-2xl"></div>
+            
+            <h4 class="font-serif font-bold text-xl mb-6 text-teal-400">Quick Contact Info</h4>
+            
+            <div class="space-y-4">
+              <!-- Location Info -->
+              <a href="https://maps.google.com/?q=Pati,+Jawa+Tengah" target="_blank" class="flex items-start space-x-4 p-2.5 rounded-xl hover:bg-white/5 transition-colors group">
+                <div class="p-2 rounded-lg bg-white/10 text-teal-400 group-hover:bg-teal-500 group-hover:text-white transition-all">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase font-bold text-slate-400 block tracking-widest leading-none">Location</span>
+                  <span class="text-sm font-medium block mt-1 text-slate-200">Pati, Central Java</span>
+                </div>
+              </a>
+
+              <!-- Phone Info -->
+              <a href="tel:085540674169" class="flex items-start space-x-4 p-2.5 rounded-xl hover:bg-white/5 transition-colors group">
+                <div class="p-2 rounded-lg bg-white/10 text-teal-400 group-hover:bg-teal-500 group-hover:text-white transition-all">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase font-bold text-slate-400 block tracking-widest leading-none">Phone Number</span>
+                  <span class="text-sm font-medium block mt-1 text-slate-200">0855-4067-4169</span>
+                </div>
+              </a>
+
+              <!-- Email Info -->
+              <a href="mailto:sahendadevi@gmail.com" class="flex items-start space-x-4 p-2.5 rounded-xl hover:bg-white/5 transition-colors group">
+                <div class="p-2 rounded-lg bg-white/10 text-teal-400 group-hover:bg-teal-500 group-hover:text-white transition-all">
+                  <i data-lucide="mail" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase font-bold text-slate-400 block tracking-widest leading-none">Email Address</span>
+                  <span class="text-sm font-medium block mt-1 text-slate-200 break-all">sahendadevi@gmail.com</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Perjalanan: Dual Timeline Component -->
+  <section id="perjalanan" class="py-20 md:py-28 bg-gradient-to-b from-slate-50 to-white">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+      
+      <!-- Section Title -->
+      <div class="text-center max-w-3xl mx-auto mb-16 md:mb-24 reveal">
+        <h2 class="font-serif font-bold text-3xl md:text-4xl text-navy-900">Educational & Organizational Journey</h2>
+        <div class="w-16 h-1 bg-teal-500 mx-auto mt-4 rounded-full"></div>
+        <p class="text-slate-500 mt-4 text-base md:text-lg">The integration between formal academic pathways and hands-on leadership roles that shape professional capability.</p>
+      </div>
+
+      <!-- Grid Dual Column -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start relative">
+        <!-- Vertical divider for large displays -->
+        <div class="hidden lg:block absolute left-1/2 top-4 bottom-4 w-px bg-slate-200 -translate-x-1/2"></div>
+        
+        <!-- Column Left: Pendidikan -->
+        <div class="space-y-12 reveal">
+          <div class="flex items-center space-x-4 mb-4">
+            <div class="p-3 bg-teal-50 text-teal-600 rounded-2xl shadow-sm border border-teal-100">
+              <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif font-bold text-2xl text-navy-900">Formal Academic Pathway</h3>
+          </div>
+
+          <!-- Academic Timeline Container -->
+          <div class="border-l-2 border-slate-200/80 ml-6 pl-8 space-y-10 relative">
+            
+            <!-- SD -->
+            <div class="relative group">
+              <!-- Custom Interactive Indicator Dot -->
+              <div class="absolute -left-[41px] top-1.5 w-6 h-6 rounded-full border-4 border-[#FAFAFA] bg-slate-300 group-hover:bg-teal-500 group-hover:border-teal-100 transition-all duration-300 shadow-sm flex items-center justify-center">
+                <div class="w-1.5 h-1.5 bg-white rounded-full"></div>
+              </div>
+              
+              <!-- Timeline Card -->
+              <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm group-hover:shadow-md transition-all duration-300 transform group-hover:-translate-y-0.5">
+                <span class="inline-block bg-slate-100 text-slate-700 px-3 py-1 rounded-full text-xs font-bold mb-3 tracking-wide">2013 - 2019</span>
+                <h4 class="font-serif font-bold text-lg text-navy-900 group-hover:text-teal-600 transition-colors">SD Negeri Sitiluhur 02</h4>
+                <p class="text-xs font-semibold text-slate-400 mt-1 uppercase tracking-wider">Primary Education</p>
+                <p class="text-slate-500 text-sm mt-2 leading-relaxed">Developed foundational discipline, independent study habits, and early participation in school activities.</p>
+              </div>
+            </div>
+
+            <!-- SMP -->
+            <div class="relative group">
+              <div class="absolute -left-[41px] top-1.5 w-6 h-6 rounded-full border-4 border-[#FAFAFA] bg-slate-300 group-hover:bg-teal-500 group-hover:border-teal-100 transition-all duration-300 shadow-sm flex items-center justify-center">
+                <div class="w-1.5 h-1.5 bg-white rounded-full"></div>
+              </div>
+              <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm group-hover:shadow-md transition-all duration-300 transform group-hover:-translate-y-0.5">
+                <span class="inline-block bg-slate-100 text-slate-700 px-3 py-1 rounded-full text-xs font-bold mb-3 tracking-wide">2019 - 2022</span>
+                <h4 class="font-serif font-bold text-lg text-navy-900 group-hover:text-teal-600 transition-colors">SMP Negeri 1 Tlogowungu</h4>
+                <p class="text-xs font-semibold text-slate-400 mt-1 uppercase tracking-wider">Junior High School</p>
+                <p class="text-slate-500 text-sm mt-2 leading-relaxed">Actively engaged in social development transitions, honing teamwork, group collaboration, and structured academic assignments.</p>
+              </div>
+            </div>
+
+            <!-- SMA -->
+            <div class="relative group">
+              <div class="absolute -left-[41px] top-1.5 w-6 h-6 rounded-full border-4 border-[#FAFAFA] bg-slate-300 group-hover:bg-teal-500 group-hover:border-teal-100 transition-all duration-300 shadow-sm flex items-center justify-center">
+                <div class="w-1.5 h-1.5 bg-white rounded-full"></div>
+              </div>
+              <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm group-hover:shadow-md transition-all duration-300 transform group-hover:-translate-y-0.5">
+                <span class="inline-block bg-slate-100 text-slate-700 px-3 py-1 rounded-full text-xs font-bold mb-3 tracking-wide">2022 - 2025</span>
+                <h4 class="font-serif font-bold text-lg text-navy-900 group-hover:text-teal-600 transition-colors">SMA Negeri 3 Pati</h4>
+                <p class="text-xs font-semibold text-slate-400 mt-1 uppercase tracking-wider">Senior High School</p>
+                <p class="text-slate-500 text-sm mt-2 leading-relaxed">Pursued academic tracks that built scientific research readiness, critical reasoning, and leadership in school extracurricular boards.</p>
+              </div>
+            </div>
+
+            <!-- Kuliah -->
+            <div class="relative group">
+              <div class="absolute -left-[41px] top-1.5 w-6 h-6 rounded-full border-4 border-[#FAFAFA] bg-teal-500 border-teal-100 transition-all duration-300 shadow-sm flex items-center justify-center pulse-teal">
+                <div class="w-1.5 h-1.5 bg-white rounded-full"></div>
+              </div>
+              <div class="bg-gradient-to-tr from-white to-teal-50/20 p-6 rounded-2xl border border-teal-100 shadow-md group-hover:shadow-lg transition-all duration-300 transform group-hover:-translate-y-0.5">
+                <span class="inline-block bg-teal-100 text-teal-800 px-3 py-1 rounded-full text-xs font-bold mb-3 tracking-wide">2025 - 2029 (Expected)</span>
+                <h4 class="font-serif font-bold text-lg text-navy-900 group-hover:text-teal-600 transition-colors">Universitas Negeri Semarang</h4>
+                <p class="text-xs font-semibold text-teal-600 mt-1 uppercase tracking-wider">Development Economics - Bachelor's Degree</p>
+                <p class="text-slate-500 text-sm mt-2 leading-relaxed">Focusing on national economic policy analysis, sustainable development, public welfare, and analytical socio-economic research.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Column Right: Pengalaman Organisasi & Kepanitiaan -->
+        <div class="space-y-12 reveal">
+          <div class="flex items-center space-x-4 mb-4">
+            <div class="p-3 bg-navy-900 text-teal-400 rounded-2xl shadow-sm border border-navy-950">
+              <i data-lucide="users" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif font-bold text-2xl text-navy-900">Leadership & Organizations</h3>
+          </div>
+
+          <!-- Organizational Timeline Container -->
+          <div class="border-l-2 border-slate-200/80 ml-6 pl-8 space-y-10 relative">
+            
+            <!-- 2024 Milestones -->
+            <div class="relative group">
+              <div class="absolute -left-[41px] top-1.5 w-6 h-6 rounded-full border-4 border-[#FAFAFA] bg-slate-300 group-hover:bg-teal-500 group-hover:border-teal-100 transition-all duration-300 shadow-sm flex items-center justify-center">
+                <div class="w-1.5 h-1.5 bg-white rounded-full"></div>
+              </div>
+              <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm group-hover:shadow-md transition-all duration-300 transform group-hover:-translate-y-0.5">
+                <span class="inline-block bg-teal-50 text-teal-700 px-3 py-1 rounded-full text-xs font-bold mb-3 tracking-wide">2024</span>
+                
+                <div class="space-y-4">
+                  <!-- PMR -->
+                  <div class="org-item cursor-pointer hover:bg-slate-50/70 p-3 -mx-3 rounded-xl border border-transparent hover:border-slate-100 block transition-all duration-300 group/org relative"
+                       data-org-slug="pmr"
+                       data-org-title="Youth Red Cross (PMR)"
+                       data-org-role="Active Member & Field Coordinator"
+                       data-org-year="2024"
+                       data-org-desc="Trained in basic first aid, emergency disaster response, social crisis management, and coordinated small-scale local evacuation aid.">
+                    <div class="flex justify-between items-start">
+                      <div>
+                        <h4 class="font-serif font-bold text-base text-navy-900 group-hover/org:text-teal-600 transition-colors">Youth Red Cross (PMR)</h4>
+                        <p class="text-[11px] font-bold text-slate-400 uppercase tracking-widest mt-0.5">Active Member & Field Coordinator</p>
+                      </div>
+                      <span class="text-slate-300 group-hover/org:text-teal-500 transition-colors mt-0.5">
+                        <i data-lucide="image" class="w-4 h-4"></i>
+                      </span>
+                    </div>
+                    <p class="text-slate-500 text-sm mt-1.5 leading-relaxed">Trained in basic first aid, emergency disaster response, social crisis management, and coordinated small-scale local evacuation aid.</p>
+                  </div>
+
+                  <!-- KIR -->
+                  <div class="org-item cursor-pointer hover:bg-slate-50/70 p-3 -mx-3 rounded-xl border border-transparent hover:border-slate-100 block transition-all duration-300 group/org relative border-t border-slate-100/50 pt-4"
+                       data-org-slug="kir"
+                       data-org-title="Youth Scientific Club (KIR)"
+                       data-org-role="Research Staff & Scientific Article Writer"
+                       data-org-year="2024"
+                       data-org-desc="Studied fundamental research methodologies, conducted sociological research, and authored scientific papers based on school primary data.">
+                    <div class="flex justify-between items-start">
+                      <div>
+                        <h4 class="font-serif font-bold text-base text-navy-900 group-hover/org:text-teal-600 transition-colors">Youth Scientific Club (KIR)</h4>
+                        <p class="text-[11px] font-bold text-slate-400 uppercase tracking-widest mt-0.5">Research Staff & Scientific Article Writer</p>
+                      </div>
+                      <span class="text-slate-300 group-hover/org:text-teal-500 transition-colors mt-0.5">
+                        <i data-lucide="image" class="w-4 h-4"></i>
+                      </span>
+                    </div>
+                    <p class="text-slate-500 text-sm mt-1.5 leading-relaxed">Studied fundamental research methodologies, conducted sociological research, and authored scientific papers based on school primary data.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2025 Milestones -->
+            <div class="relative group">
+              <div class="absolute -left-[41px] top-1.5 w-6 h-6 rounded-full border-4 border-[#FAFAFA] bg-slate-300 group-hover:bg-teal-500 group-hover:border-teal-100 transition-all duration-300 shadow-sm flex items-center justify-center">
+                <div class="w-1.5 h-1.5 bg-white rounded-full"></div>
+              </div>
+              <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm group-hover:shadow-md transition-all duration-300 transform group-hover:-translate-y-0.5">
+                <span class="inline-block bg-teal-50 text-teal-700 px-3 py-1 rounded-full text-xs font-bold mb-3 tracking-wide">2025</span>
+                
+                <div class="space-y-4">
+                  <!-- Aksavera -->
+                  <div class="org-item cursor-pointer hover:bg-slate-50/70 p-3 -mx-3 rounded-xl border border-transparent hover:border-slate-100 block transition-all duration-300 group/org relative"
+                       data-org-slug="aksavera"
+                       data-org-title="Aksavera Project"
+                       data-org-role="Media & Documentation Staff"
+                       data-org-year="2025"
+                       data-org-desc="Developed digital campaign visual assets, designed creative publication materials via Canva, and documented event proceedings.">
+                    <div class="flex justify-between items-start">
+                      <div>
+                        <h4 class="font-serif font-bold text-base text-navy-900 group-hover/org:text-teal-600 transition-colors">Aksavera Project</h4>
+                        <p class="text-[11px] font-bold text-slate-400 uppercase tracking-widest mt-0.5">Media & Documentation Staff</p>
+                      </div>
+                      <span class="text-slate-300 group-hover/org:text-teal-500 transition-colors mt-0.5">
+                        <i data-lucide="image" class="w-4 h-4"></i>
+                      </span>
+                    </div>
+                    <p class="text-slate-500 text-sm mt-1.5 leading-relaxed">Developed digital campaign visual assets, designed creative publication materials via Canva, and documented event proceedings.</p>
+                  </div>
+
+                  <!-- Brilliant Awards -->
+                  <div class="org-item cursor-pointer hover:bg-slate-50/70 p-3 -mx-3 rounded-xl border border-transparent hover:border-slate-100 block transition-all duration-300 group/org relative border-t border-slate-100/50 pt-4"
+                       data-org-slug="brilliant-awards"
+                       data-org-title="Brilliant Awards"
+                       data-org-role="Public Relations (PR) Staff"
+                       data-org-year="2025"
+                       data-org-desc="Acted as an external liaison for sponsorships, communicated event timelines, and coordinated with media partners.">
+                    <div class="flex justify-between items-start">
+                      <div>
+                        <h4 class="font-serif font-bold text-base text-navy-900 group-hover/org:text-teal-600 transition-colors">Brilliant Awards</h4>
+                        <p class="text-[11px] font-bold text-slate-400 uppercase tracking-widest mt-0.5">Public Relations (PR) Staff</p>
+                      </div>
+                      <span class="text-slate-300 group-hover/org:text-teal-500 transition-colors mt-0.5">
+                        <i data-lucide="image" class="w-4 h-4"></i>
+                      </span>
+                    </div>
+                    <p class="text-slate-500 text-sm mt-1.5 leading-relaxed">Acted as an external liaison for sponsorships, communicated event timelines, and coordinated with media partners.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2026 Milestones -->
+            <div class="relative group">
+              <div class="absolute -left-[41px] top-1.5 w-6 h-6 rounded-full border-4 border-[#FAFAFA] bg-teal-500 border-teal-100 transition-all duration-300 shadow-sm flex items-center justify-center pulse-teal">
+                <div class="w-1.5 h-1.5 bg-white rounded-full"></div>
+              </div>
+              <div class="bg-gradient-to-tr from-white to-teal-50/10 p-6 rounded-2xl border border-teal-100 shadow-md group-hover:shadow-lg transition-all duration-300 transform group-hover:-translate-y-0.5">
+                <span class="inline-block bg-teal-100 text-teal-800 px-3 py-1 rounded-full text-xs font-bold mb-3 tracking-wide">2026</span>
+                
+                <div class="space-y-4">
+                  <!-- SI SEMAR -->
+                  <div class="org-item cursor-pointer hover:bg-slate-50/70 p-3 -mx-3 rounded-xl border border-transparent hover:border-slate-100 block transition-all duration-300 group/org relative"
+                       data-org-slug="si-semar"
+                       data-org-title="SI SEMAR"
+                       data-org-role="Public Relations Staff"
+                       data-org-year="2026"
+                       data-org-desc="Drafted press releases, managed social media channels, maintained event reputation, and established strategic partnerships with external communities.">
+                    <div class="flex justify-between items-start">
+                      <div>
+                        <div class="flex items-center space-x-2">
+                          <h4 class="font-serif font-bold text-base text-navy-900 group-hover/org:text-teal-600 transition-colors">SI SEMAR</h4>
+                          <span class="bg-teal-50 text-teal-600 px-2 py-0.5 rounded text-[9px] font-bold uppercase tracking-wider">PR</span>
+                        </div>
+                        <p class="text-[11px] font-bold text-slate-400 uppercase tracking-widest mt-0.5">Public Relations Staff</p>
+                      </div>
+                      <span class="text-slate-300 group-hover/org:text-teal-500 transition-colors mt-0.5">
+                        <i data-lucide="image" class="w-4 h-4"></i>
+                      </span>
+                    </div>
+                    <p class="text-slate-500 text-sm mt-1.5 leading-relaxed">Drafted press releases, managed social media channels, maintained event reputation, and established strategic partnerships with external communities.</p>
+                  </div>
+                  
+                  <!-- Bidding DET -->
+                  <div class="org-item cursor-pointer hover:bg-slate-50/70 p-3 -mx-3 rounded-xl border border-transparent hover:border-slate-100 block transition-all duration-300 group/org relative border-t border-slate-100/50 pt-4"
+                       data-org-slug="bidding-det"
+                       data-org-title="Bidding Chair of DET"
+                       data-org-role="Head Coordinator / PIC"
+                       data-org-year="2026"
+                       data-org-desc="Coordinated all phases of the DET (Development Economics Tournament) leadership selection, chaired panel debates, and aligned SOPs for candidate evaluation.">
+                    <div class="flex justify-between items-start">
+                      <div>
+                        <div class="flex items-center space-x-2">
+                          <h4 class="font-serif font-bold text-base text-navy-900 group-hover/org:text-teal-600 transition-colors">Bidding Chair of DET</h4>
+                          <span class="bg-amber-50 text-amber-600 px-2 py-0.5 rounded text-[9px] font-bold uppercase tracking-wider">PIC</span>
+                        </div>
+                        <p class="text-[11px] font-bold text-slate-400 uppercase tracking-widest mt-0.5">Head Coordinator / PIC</p>
+                      </div>
+                      <span class="text-slate-300 group-hover/org:text-teal-500 transition-colors mt-0.5">
+                        <i data-lucide="image" class="w-4 h-4"></i>
+                      </span>
+                    </div>
+                    <p class="text-slate-500 text-sm mt-1.5 leading-relaxed">Coordinated all phases of the DET (Development Economics Tournament) leadership selection, chaired panel debates, and aligned SOPs for candidate evaluation.</p>
+                  </div>
+
+                  <!-- Bidding PKKMB FEB -->
+                  <div class="org-item cursor-pointer hover:bg-slate-50/70 p-3 -mx-3 rounded-xl border border-transparent hover:border-slate-100 block transition-all duration-300 group/org relative border-t border-slate-100/50 pt-4"
+                       data-org-slug="bidding-pkkmb-feb"
+                       data-org-title="Bidding Chair of PKKMB FEB"
+                       data-org-role="Media & Publication Staff"
+                       data-org-year="2026"
+                       data-org-desc="Designed an integrated digital visual campaign system to introduce the FEB Faculty Orientation (PKKMB) across primary media platforms.">
+                    <div class="flex justify-between items-start">
+                      <div>
+                        <div class="flex items-center space-x-2">
+                          <h4 class="font-serif font-bold text-base text-navy-900 group-hover/org:text-teal-600 transition-colors">Bidding Chair of PKKMB FEB</h4>
+                          <span class="bg-indigo-50 text-indigo-600 px-2 py-0.5 rounded text-[9px] font-bold uppercase tracking-wider">Media</span>
+                        </div>
+                        <p class="text-[11px] font-bold text-slate-400 uppercase tracking-widest mt-0.5">Media & Publication Staff</p>
+                      </div>
+                      <span class="text-slate-300 group-hover/org:text-teal-500 transition-colors mt-0.5">
+                        <i data-lucide="image" class="w-4 h-4"></i>
+                      </span>
+                    </div>
+                    <p class="text-slate-500 text-sm mt-1.5 leading-relaxed">Designed an integrated digital visual campaign system to introduce the FEB Faculty Orientation (PKKMB) across primary media platforms.</p>
+                  </div>
+
+                  <!-- Legacy -->
+                  <div class="org-item cursor-pointer hover:bg-slate-50/70 p-3 -mx-3 rounded-xl border border-transparent hover:border-slate-100 block transition-all duration-300 group/org relative border-t border-slate-100/50 pt-4"
+                       data-org-slug="legacy"
+                       data-org-title="Legacy"
+                       data-org-role="Event Coordinator Staff"
+                       data-org-year="2026"
+                       data-org-desc="Responsible for designing the master rundown, coordinating technical preparations with national speakers, and ensuring seamless event execution from start to finish.">
+                    <div class="flex justify-between items-start">
+                      <div>
+                        <div class="flex items-center space-x-2">
+                          <h4 class="font-serif font-bold text-base text-navy-900 group-hover/org:text-teal-600 transition-colors">Legacy</h4>
+                          <span class="bg-rose-50 text-rose-600 px-2 py-0.5 rounded text-[9px] font-bold uppercase tracking-wider">Event</span>
+                        </div>
+                        <p class="text-[11px] font-bold text-slate-400 uppercase tracking-widest mt-0.5">Event Coordinator Staff</p>
+                      </div>
+                      <span class="text-slate-300 group-hover/org:text-teal-500 transition-colors mt-0.5">
+                        <i data-lucide="image" class="w-4 h-4"></i>
+                      </span>
+                    </div>
+                    <p class="text-slate-500 text-sm mt-1.5 leading-relaxed">Responsible for designing the master rundown, coordinating technical preparations with national speakers, and ensuring seamless event execution from start to finish.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Keahlian Section -->
+  <section id="keahlian" class="py-20 md:py-28 bg-white border-y border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 md:px-12">
+      
+      <!-- Section Title -->
+      <div class="text-center max-w-3xl mx-auto mb-16 md:mb-20 reveal">
+        <h2 class="font-serif font-bold text-3xl md:text-4xl text-navy-900">Competencies & Special Skills</h2>
+        <div class="w-16 h-1 bg-teal-500 mx-auto mt-4 rounded-full"></div>
+        <p class="text-slate-500 mt-4 text-base md:text-lg">A combination of technical capabilities (Hard Skills) supporting academic studies and emotional intelligence (Soft Skills) for field team leadership.</p>
+      </div>
+
+      <!-- Skills Grid Container -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        
+        <!-- Left Column: Hard Skills -->
+        <div class="bg-slate-50 rounded-3xl p-8 border border-slate-100 shadow-sm reveal">
+          <div class="flex items-center space-x-3 mb-6">
+            <div class="p-2.5 bg-teal-100 text-teal-700 rounded-xl">
+              <i data-lucide="wrench" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif font-bold text-xl text-navy-900">Practical & Technical Capabilities (Hard Skills)</h3>
+          </div>
+
+          <p class="text-sm text-slate-500 mb-6 leading-relaxed">Operational and analytical skills supporting scientific research, data processing, report visualization, and field first aid response.</p>
+
+          <!-- Badges Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            
+            <!-- Canva -->
+            <div class="bg-white border border-slate-200/60 p-4 rounded-2xl transition-all duration-300 hover:border-teal-400 hover:shadow-sm hover:bg-teal-50/10 group flex items-start space-x-3">
+              <div class="p-2 bg-slate-50 rounded-xl text-navy-800 group-hover:bg-teal-100 group-hover:text-teal-600 transition-colors">
+                <i data-lucide="palette" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-navy-900 leading-tight">Graphic Design (Canva)</h4>
+                <p class="text-xs text-slate-500 mt-1 leading-normal">Creating social media visuals, banners, event posters, and innovative presentation slide decks.</p>
+              </div>
+            </div>
+
+            <!-- MS Office -->
+            <div class="bg-white border border-slate-200/60 p-4 rounded-2xl transition-all duration-300 hover:border-teal-400 hover:shadow-sm hover:bg-teal-50/10 group flex items-start space-x-3">
+              <div class="p-2 bg-slate-50 rounded-xl text-navy-800 group-hover:bg-teal-100 group-hover:text-teal-600 transition-colors">
+                <i data-lucide="file-text" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-navy-900 leading-tight">MS Office Suite</h4>
+                <p class="text-xs text-slate-500 mt-1 leading-normal">Proficiency in Word (official documents), Excel (basic formulas), and PowerPoint (academic slides).</p>
+              </div>
+            </div>
+
+            <!-- Public Speaking -->
+            <div class="bg-white border border-slate-200/60 p-4 rounded-2xl transition-all duration-300 hover:border-teal-400 hover:shadow-sm hover:bg-teal-50/10 group flex items-start space-x-3">
+              <div class="p-2 bg-slate-50 rounded-xl text-navy-800 group-hover:bg-teal-100 group-hover:text-teal-600 transition-colors">
+                <i data-lucide="mic" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-navy-900 leading-tight">Public Speaking</h4>
+                <p class="text-xs text-slate-500 mt-1 leading-normal">Delivering persuasive speeches, moderating panel discussions, and presenting research reports systematically.</p>
+              </div>
+            </div>
+
+            <!-- Field Management -->
+            <div class="bg-white border border-slate-200/60 p-4 rounded-2xl transition-all duration-300 hover:border-teal-400 hover:shadow-sm hover:bg-teal-50/10 group flex items-start space-x-3">
+              <div class="p-2 bg-slate-50 rounded-xl text-navy-800 group-hover:bg-teal-100 group-hover:text-teal-600 transition-colors">
+                <i data-lucide="navigation" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-navy-900 leading-tight">Field Management</h4>
+                <p class="text-xs text-slate-500 mt-1 leading-normal">Managing event operations, mapping emergency routes, and coordinating tactical logistics in the field.</p>
+              </div>
+            </div>
+
+            <!-- Scientific Writing -->
+            <div class="bg-white border border-slate-200/60 p-4 rounded-2xl transition-all duration-300 hover:border-teal-400 hover:shadow-sm hover:bg-teal-50/10 group flex items-start space-x-3">
+              <div class="p-2 bg-slate-50 rounded-xl text-navy-800 group-hover:bg-teal-100 group-hover:text-teal-600 transition-colors">
+                <i data-lucide="book-open" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-navy-900 leading-tight">Scientific Writing & Research</h4>
+                <p class="text-xs text-slate-500 mt-1 leading-normal">Formulating socio-economic frameworks, sourcing credible literature, and drawing analytical hypotheses.</p>
+              </div>
+            </div>
+
+            <!-- First Aid -->
+            <div class="bg-white border border-slate-200/60 p-4 rounded-2xl transition-all duration-300 hover:border-teal-400 hover:shadow-sm hover:bg-teal-50/10 group flex items-start space-x-3">
+              <div class="p-2 bg-slate-50 rounded-xl text-navy-800 group-hover:bg-teal-100 group-hover:text-teal-600 transition-colors">
+                <i data-lucide="heart-pulse" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-navy-900 leading-tight">Basic First Aid</h4>
+                <p class="text-xs text-slate-500 mt-1 leading-normal">Foundational emergency medical response, basic CPR, shock management, and wound dressing.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right Column: Soft Skills -->
+        <div class="bg-slate-50 rounded-3xl p-8 border border-slate-100 shadow-sm reveal">
+          <div class="flex items-center space-x-3 mb-6">
+            <div class="p-2.5 bg-navy-900 text-teal-400 rounded-xl">
+              <i data-lucide="brain" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif font-bold text-xl text-navy-900">Interpersonal Capabilities (Soft Skills)</h3>
+          </div>
+
+          <p class="text-sm text-slate-500 mb-6 leading-relaxed">Relational competencies ensuring organizational teams remain solid, communication flows smoothly, and crisis solving under pressure is handled wisely.</p>
+
+          <!-- Grid of Interactive Badges -->
+          <div class="grid grid-cols-2 gap-3">
+            
+            <!-- Kepemimpinan -->
+            <div class="bg-white border border-slate-150 p-4 rounded-2xl hover:border-teal-400 transition-all duration-300 hover:shadow-sm flex flex-col justify-between">
+              <span class="p-1.5 bg-slate-50 rounded-lg text-teal-600 self-start mb-2"><i data-lucide="users" class="w-4 h-4"></i></span>
+              <h4 class="font-bold text-sm text-navy-900 leading-none">Leadership</h4>
+              <p class="text-[11px] text-slate-400 mt-1 leading-tight">Guiding and motivating team members to align with vision and goals.</p>
+            </div>
+
+            <!-- Komunikasi Efektif -->
+            <div class="bg-white border border-slate-150 p-4 rounded-2xl hover:border-teal-400 transition-all duration-300 hover:shadow-sm flex flex-col justify-between">
+              <span class="p-1.5 bg-slate-50 rounded-lg text-teal-600 self-start mb-2"><i data-lucide="message-square" class="w-4 h-4"></i></span>
+              <h4 class="font-bold text-sm text-navy-900 leading-none">Effective Communication</h4>
+              <p class="text-[11px] text-slate-400 mt-1 leading-tight">Explaining complex ideas persuasively and listening actively to feedback.</p>
+            </div>
+
+            <!-- Kerja Sama Tim -->
+            <div class="bg-white border border-slate-150 p-4 rounded-2xl hover:border-teal-400 transition-all duration-300 hover:shadow-sm flex flex-col justify-between">
+              <span class="p-1.5 bg-slate-50 rounded-lg text-teal-600 self-start mb-2"><i data-lucide="users-2" class="w-4 h-4"></i></span>
+              <h4 class="font-bold text-sm text-navy-900 leading-none">Team Collaboration</h4>
+              <p class="text-[11px] text-slate-400 mt-1 leading-tight">Fostering synergy, respecting distinct roles, and collaborating closely.</p>
+            </div>
+
+            <!-- Manajemen Waktu -->
+            <div class="bg-white border border-slate-150 p-4 rounded-2xl hover:border-teal-400 transition-all duration-300 hover:shadow-sm flex flex-col justify-between">
+              <span class="p-1.5 bg-slate-50 rounded-lg text-teal-600 self-start mb-2"><i data-lucide="clock" class="w-4 h-4"></i></span>
+              <h4 class="font-bold text-sm text-navy-900 leading-none">Time Management</h4>
+              <p class="text-[11px] text-slate-400 mt-1 leading-tight">Balancing rigorous academic schedules with demanding organizational duties.</p>
+            </div>
+
+            <!-- Problem Solving -->
+            <div class="bg-white border border-slate-150 p-4 rounded-2xl hover:border-teal-400 transition-all duration-300 hover:shadow-sm flex flex-col justify-between">
+              <span class="p-1.5 bg-slate-50 rounded-lg text-teal-600 self-start mb-2"><i data-lucide="shield-alert" class="w-4 h-4"></i></span>
+              <h4 class="font-bold text-sm text-navy-900 leading-none">Problem Solving</h4>
+              <p class="text-[11px] text-slate-400 mt-1 leading-tight">Thinking critically to identify tactical solutions under operational hurdles.</p>
+            </div>
+
+            <!-- Adaptabilitas -->
+            <div class="bg-white border border-slate-150 p-4 rounded-2xl hover:border-teal-400 transition-all duration-300 hover:shadow-sm flex flex-col justify-between">
+              <span class="p-1.5 bg-slate-50 rounded-lg text-teal-600 self-start mb-2"><i data-lucide="smile" class="w-4 h-4"></i></span>
+              <h4 class="font-bold text-sm text-navy-900 leading-none">Adaptability</h4>
+              <p class="text-[11px] text-slate-400 mt-1 leading-tight">Quickly adjusting to structural changes, new teams, and environments.</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact & Collaboration Section -->
+  <section id="kontak" class="py-20 md:py-28 bg-[#FAFAFA]">
+    <div class="max-w-5xl mx-auto px-6">
+      
+      <!-- Contact Card (Navy Background) -->
+      <div class="bg-navy-900 text-white rounded-[32px] p-8 sm:p-12 md:p-16 relative overflow-hidden shadow-2xl shadow-navy-950/30 reveal">
+        <!-- Abstract glowing circles -->
+        <div class="absolute -right-20 -top-20 w-80 h-80 bg-teal-500/10 rounded-full filter blur-3xl pointer-events-none"></div>
+        <div class="absolute -left-20 -bottom-20 w-80 h-80 bg-teal-500/5 rounded-full filter blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-3xl mx-auto text-center space-y-6 relative z-10">
+          <div class="inline-flex items-center space-x-2 bg-white/10 text-teal-400 border border-white/5 px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider">
+            <span>Let's Collaborate</span>
+          </div>
+
+          <h2 class="font-serif font-bold text-3xl sm:text-4xl md:text-5xl tracking-tight leading-tight">Connect with Me for Research, Projects, & Leadership Roles</h2>
+          
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl mx-auto">
+            Do you need a dynamic partner for socio-economic research, a dependable coordinator for field projects, or want to discuss student leadership initiatives? Reach out to me directly below.
+          </p>
+
+          <!-- Interactive Action Controls Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-6 max-w-xl mx-auto">
+            <!-- Email Anchor -->
+            <a href="mailto:sahendadevi@gmail.com" class="bg-teal-600 hover:bg-teal-500 text-white py-4 px-6 rounded-full font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-teal-500/20 text-sm flex items-center justify-center space-x-2 group">
+              <i data-lucide="mail" class="w-4 h-4 transform group-hover:-translate-y-0.5 transition-transform"></i>
+              <span>sahendadevi@gmail.com</span>
+            </a>
+
+            <!-- Phone / WhatsApp Anchor -->
+            <a href="tel:085540674169" class="bg-white/10 hover:bg-white/15 border border-white/10 text-white py-4 px-6 rounded-full font-semibold transition-all duration-300 text-sm flex items-center justify-center space-x-2 group">
+              <i data-lucide="phone" class="w-4 h-4 transform group-hover:scale-110 transition-transform"></i>
+              <span>Call +62 855-4067-4169</span>
+            </a>
+          </div>
+
+          <!-- Copy Clipboard Utility with Interactive Tooltip Feedback -->
+          <div class="pt-4 flex flex-col items-center">
+            <button id="copy-email-btn" class="inline-flex items-center space-x-2 text-xs font-semibold text-teal-400/80 hover:text-teal-400 hover:underline focus:outline-none transition-colors">
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+              <span>Copy Email to Clipboard</span>
+            </button>
+            
+            <!-- Temporary Clipboard Toast Feedback -->
+            <span id="copy-toast" class="opacity-0 transition-opacity duration-300 text-[10px] font-bold text-teal-300 bg-teal-950/60 border border-teal-800 px-3 py-1 rounded-full mt-2 tracking-wide">
+              Copied successfully!
+            </span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Elegant Footer -->
+  <footer class="bg-navy-950 text-white border-t border-slate-900 py-12">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row justify-between items-center gap-6">
+      
+      <!-- Footer Logo -->
+      <div>
+        <span class="font-serif font-bold text-xl tracking-tight text-white">Sahenda Devi<span class="text-teal-500">.</span></span>
+        <p class="text-[10px] text-slate-500 uppercase tracking-widest mt-1 font-bold">Development Economics | Student Leader</p>
+      </div>
+
+      <!-- Quick Credits -->
+      <div class="text-center md:text-right">
+        <p class="text-xs text-slate-400">© 2026 Sahenda Devi. All Rights Reserved.</p>
+        <p class="text-[9px] text-slate-600 mt-1 font-medium">Premium portfolio built using HTML5, Tailwind CSS v4, & Modern JavaScript.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Premium Documentation Modal -->
+  <div id="doc-modal" class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-md opacity-0 pointer-events-none transition-all duration-300 ease-out">
+    <div class="bg-white rounded-3xl overflow-hidden shadow-2xl max-w-lg w-full transform scale-95 transition-all duration-300 ease-out flex flex-col max-h-[90vh]">
+      
+      <!-- Modal Header (Navy / Teal gradient header highlight) -->
+      <div class="relative bg-gradient-to-r from-navy-950 to-navy-900 text-white p-6 sm:p-8 flex justify-between items-start">
+        <div class="absolute -right-6 -top-6 w-24 h-24 bg-teal-500/10 rounded-full filter blur-xl"></div>
+        <div class="relative z-10">
+          <span id="modal-org-year" class="bg-teal-500/20 text-teal-300 border border-teal-500/30 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">2026</span>
+          <h3 id="modal-org-title" class="font-serif font-bold text-xl sm:text-2xl mt-3 leading-tight">SI SEMAR</h3>
+          <p id="modal-org-role" class="text-xs font-semibold text-slate-300 uppercase tracking-widest mt-1">Staff Hubungan Masyarakat</p>
+        </div>
+        <button id="modal-close-btn" class="p-2 rounded-full bg-white/10 text-white hover:bg-white/20 transition-colors focus:outline-none relative z-10" aria-label="Close modal">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Modal Body (Scrollable if needed) -->
+      <div class="p-6 sm:p-8 space-y-6 overflow-y-auto flex-1">
+        
+        <!-- Image Area -->
+        <div class="relative w-full aspect-[16/10] bg-slate-50 rounded-2xl overflow-hidden border border-slate-100/80 shadow-inner flex items-center justify-center">
+          
+          <!-- Loading Spinner -->
+          <div id="modal-img-spinner" class="absolute inset-0 flex items-center justify-center bg-slate-50 z-10 transition-opacity duration-300">
+            <div class="w-8 h-8 border-4 border-teal-500 border-t-transparent rounded-full animate-spin"></div>
+          </div>
+          
+          <!-- Fallback Box (No Image Found) -->
+          <div id="modal-img-fallback" class="hidden absolute inset-0 flex flex-col items-center justify-center text-slate-400 p-6 text-center space-y-3 bg-slate-50/50">
+            <div class="p-3 bg-slate-100 rounded-2xl text-slate-400">
+              <i data-lucide="image-off" class="w-8 h-8"></i>
+            </div>
+            <div>
+              <p class="text-sm font-bold text-navy-900 leading-tight">Documentation Not Yet Uploaded</p>
+              <p class="text-xs text-slate-500 mt-1 max-w-xs">Fallback: no image found at assets/organisasi/[org]/image.png</p>
+            </div>
+          </div>
+
+          <!-- Main Image -->
+          <img id="modal-org-img" src="" alt="Organization Documentation" class="w-full h-full object-cover object-center transform transition-transform duration-500 hover:scale-105">
+        </div>
+
+        <!-- Description Box -->
+        <div class="space-y-2">
+          <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest leading-none">Activity Description</h4>
+          <p id="modal-org-desc" class="text-navy-600 text-sm leading-relaxed">
+            Menyusun siaran pers, mengelola media sosial, menjaga reputasi acara, serta menjalin kerja sama strategis dengan komunitas eksternal.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="bg-slate-50 border-t border-slate-100 px-6 py-4 flex justify-end">
+        <button id="modal-footer-close-btn" class="bg-navy-900 hover:bg-teal-600 text-white text-xs font-semibold uppercase tracking-wider px-6 py-3 rounded-full transition-all duration-300 shadow-md">Close</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Main Vite entry script -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
